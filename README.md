@@ -17,12 +17,10 @@ This workflow supports large-scale wetland mapping, soil–water modeling, habit
 
 🗂️ Data Sources
 1. Ducks Unlimited Canada (DUC) Wetland Survey Data
-
 Ground-truth wetland points/polygons
 Used as the reference labels (wetland / non-wetland)
 
 2. Satellite & Remote Sensing Predictors
-
 Sentinel-1 (VV, VH) backscatter
 Sentinel-2 (optical bands + indices): NDVI, NDWI, EVI, RE bands
 Landsat & HLS (optional)
@@ -53,5 +51,21 @@ Extract predictors from multiple data sources
 Build training dataset (wetland vs non-wetland)
 Train a machine-learning model (Random Forest/XGBoost)
 Predict wetland probability across Prairie croplands
+
+🌍 Applications
+Prairie wetland inventory & monitoring
+Soil–water modeling
+Agricultural drainage risk analysis
+Habitat mapping
+Environmental planning and conservation
+Integration into crop modeling workflows
+
+
+
+📬 Contact
+Thuan Ha
+thuan.ha@usask.ca
+Research Officer, University of Saskatchewan
+GitHub: https://github.com/thuanhavan
 Generate final wetland mask using probability threshold
 Export maps and statistics
